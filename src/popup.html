@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>InboxPilot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="popup-body">
+  <div class="popup-header">
+    <div class="popup-title">📬 InboxPilot</div>
+    <div class="header-actions">
+      <button id="scanBtn" class="btn-primary">Scan Now</button>
+      <button id="boardBtn">Open Board</button>
+      <button id="settingsBtn" title="Settings">⚙️</button>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <span id="statusText">Ready</span>
+    <span id="totalText">0 emails</span>
+  </div>
+
+  <div id="errorBox" class="error-banner" style="display: none;"></div>
+
+  <div id="pillGrid" class="pill-grid"></div>
+
+  <div style="font-weight: 700; font-size: 12px; margin-bottom: 8px; color: #334155;">
+    Urgent &amp; Registerable Events
+  </div>
+  <div id="urgentList"></div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
